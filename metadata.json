@@ -1,0 +1,7 @@
+{
+  "name": "RetroSnap Polaroid",
+  "description": "A retro-style polaroid camera app where you can take photos and pin them to a virtual corkboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
